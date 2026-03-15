@@ -9,7 +9,7 @@ st.subheader("AI-Driven Technical Alignment & Gap Analysis")
 # Sidebar Configuration
 with st.sidebar:
     st.header("Authentication")
-    api_key = st.text_input("Enter Gemini API Key", type="password")
+    api_key = st.secrets["GOOGLE_API_KEY"]
     model_choice = st.selectbox("Select Intelligence Level", ["gemini-flash-latest", "gemini-pro-latest"])
     st.divider()
     st.info("This tool uses RAG (Retrieval-Augmented Generation) to verify candidate suitability.")
